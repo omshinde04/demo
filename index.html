@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Abhiraj Art Studio | Premium Architectural Portfolios</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=Playfair+Display:wght@700;900&amp;family=Montserrat:wght@400;500;600&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#d4af37",
+                        "background-main": "#ffffff",
+                        "background-alt": "#f8f8f8",
+                        "text-main": "#0f0f0f",
+                        "text-muted": "#555555",
+                        "accent-gold": "#d4af37",
+                        "border-light": "#eeeeee",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"],
+                        "heading": ["Playfair Display", "serif"],
+                        "subheading": ["Montserrat", "sans-serif"],
+                    },
+                    borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+    <style type="text/tailwindcss">
+        .glass-nav {
+      background: rgba(255, 255, 255, 0.8);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(15, 15, 15, 0.05);
+    }
+    .hero-gradient {
+      background: linear-gradient(to bottom, rgba(255, 255, 255, 0.3) 0%, rgba(255, 255, 255, 0.8) 100%);
+    }
+    .text-gold-gradient {
+      background: linear-gradient(45deg, #d4af37, #b8860b);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .service-card-shadow {
+      box-shadow: 0 10px 30px -5px rgba(0, 0, 0, 0.04);
+    }
+    .service-card-shadow:hover {
+      box-shadow: 0 20px 40px -5px rgba(212, 175, 55, 0.1);
+    }
+  </style>
+</head>
+
+<body class="bg-background-main font-display text-text-main selection:bg-primary/30">
+    <nav class="fixed top-0 w-full z-50 glass-nav">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <div class="flex items-center gap-3 group cursor-pointer">
+                <div class="w-10 h-10 bg-primary flex items-center justify-center rounded">
+                    <span class="material-symbols-outlined text-white font-bold">architecture</span>
+                </div>
+                <h1 class="font-heading text-xl tracking-wider text-text-main">Abhiraj <span class="text-primary">Art
+                        Studio</span></h1>
+            </div>
+            <div class="hidden md:flex items-center gap-10">
+                <a class="text-sm font-subheading uppercase tracking-widest text-text-muted hover:text-primary transition-colors"
+                    href="#">Home</a>
+                <a class="text-sm font-subheading uppercase tracking-widest text-text-muted hover:text-primary transition-colors"
+                    href="#about">About</a>
+                <a class="text-sm font-subheading uppercase tracking-widest text-text-muted hover:text-primary transition-colors"
+                    href="#services">Services</a>
+                <a class="text-sm font-subheading uppercase tracking-widest text-text-muted hover:text-primary transition-colors"
+                    href="#projects">Projects</a>
+                <a class="text-sm font-subheading uppercase tracking-widest text-text-muted hover:text-primary transition-colors"
+                    href="#contact">Contact</a>
+            </div>
+            <button
+                class="bg-primary hover:bg-primary/90 text-white px-8 py-2.5 rounded font-subheading font-bold text-xs uppercase tracking-widest transition-all">
+                Get Quote
+            </button>
+        </div>
+    </nav>
+    <section class="relative h-screen flex items-center justify-center overflow-hidden">
+        <div class="absolute inset-0">
+            <img alt="Detailed architectural model close-up" class="w-full h-full object-cover"
+                data-alt="Close up of a highly detailed white architectural model"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuC3gc110huqBB1KRgi5uuu_hoRSBCj2oZb4BGblY5DpG4FoJmGFpn8zzyOa96uWyR48NRqclBh7o4Xn_8r1TL8tXdsdTQua5Vg5yHa318hLkdCBONPzQRHM77axWDJpVQpilJS_30GWtK6-sISnVrrh9BvmtrA9qj9PV8hNEshJBDbY1ypnEBcDI3LimKuDdO__dF9jyi1QDi6JdC9PtNnbDOp_wZ6tAU_UuF0HFiS1PQuoWTucLrfQhjYdPNQ_1T5AGZV7EkuCNS8" />
+            <div class="absolute inset-0 hero-gradient"></div>
+        </div>
+        <div class="relative z-10 text-center max-w-5xl px-6">
+            <h2 class="font-subheading text-primary uppercase tracking-[0.4em] text-sm mb-6">Excellence in Precision
+            </h2>
+            <h1 class="font-heading text-5xl md:text-7xl lg:text-8xl text-text-main mb-10 leading-tight">
+                Crafting Architectural <br /> <span class="italic text-gold-gradient">Visions</span> Into Reality
+            </h1>
+            <div class="flex flex-col md:flex-row items-center justify-center gap-6">
+                <button
+                    class="min-w-[200px] bg-primary text-white py-4 px-8 rounded font-subheading font-bold uppercase tracking-widest hover:scale-105 transition-transform shadow-lg shadow-primary/20">
+                    View Portfolio
+                </button>
+                <button
+                    class="min-w-[200px] border border-text-main/10 text-text-main py-4 px-8 rounded font-subheading font-bold uppercase tracking-widest hover:bg-text-main hover:text-white transition-all">
+                    Our Process
+                </button>
+            </div>
+        </div>
+    </section>
+    <section class="py-24 px-6 bg-background-main" id="about">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
+            <div class="space-y-8">
+                <span
+                    class="inline-block px-4 py-1 border border-primary/30 text-primary rounded-full text-xs font-subheading uppercase tracking-widest">Since
+                    2012</span>
+                <h2 class="font-heading text-4xl md:text-5xl text-text-main">The Art of <span
+                        class="text-primary italic">Micro-Architecture</span></h2>
+                <p class="text-text-muted leading-loose text-lg font-light">
+                    At Abhiraj Art Studio, we believe that every great structure begins with a tangible vision. Our
+                    master craftsmen combine traditional artisanal techniques with cutting-edge 3D printing and
+                    laser-cutting technology to produce museum-quality scale models.
+                </p>
+                <p class="text-text-muted leading-loose text-lg font-light">
+                    From massive urban masterplans to intricate interior layouts, our precision ensures that architects
+                    and developers can present their dreams with absolute confidence.
+                </p>
+                <div class="pt-6 flex gap-12">
+                    <div>
+                        <div class="text-4xl font-heading text-primary">10+</div>
+                        <div class="text-xs font-subheading uppercase tracking-widest text-text-muted mt-2">Years
+                            Experience</div>
+                    </div>
+                    <div>
+                        <div class="text-4xl font-heading text-primary">120+</div>
+                        <div class="text-xs font-subheading uppercase tracking-widest text-text-muted mt-2">Projects
+                            Delivered</div>
+                    </div>
+                </div>
+            </div>
+            <div class="grid grid-cols-2 gap-4">
+                <div class="space-y-4">
+                    <img alt="Architectural detailing" class="rounded-lg h-80 w-full object-cover shadow-sm"
+                        data-alt="Close up of miniature window detailing on a model"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuB0WU_noiGkBdzDOKAo0PFaIHOnqwv3_HFw9O7ZUCnnx1U7xpkqvHOGaaLxcVAusF3AyGj2F2ezYtu28a7xhQ_V_ktge1Y1CAPJrJh_nNMfv32jS_3kkCAja6EwsB4cQ08xs3P3sUZUCTzd1qGuO3NiJO9kk9INgeuqoiQY5P6lmMAHpv1-O0YvBFdusrVS5NibYgOmRwXQA62MvAYPPfVXUXde50bRY-feG0Vk29XNGQV-uv270AVVyxKNV9uqvrnd5HeHkex1fdw" />
+                    <img alt="Construction of model" class="rounded-lg h-48 w-full object-cover shadow-sm"
+                        data-alt="Hands working on a complex structural model"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuBdZkw1EPKbyDgpy0lj8oX7Dixii_dohUMwaqKhkGFR7Lj2LEOMRsHIqhGTlR2q9VVWQqPApH1kHbcHRJ9vbdaqLKWEb5UKT4CyJd62OdTV--1WF7wJNDp4lyExvB2SA4CpgvJJhU7GjDvKFusW-M-eFFyTN6jT04Kp6p3CAt95Wv_5s4hotoNoTGM6yNGVyU8bu1zYig1nV_Oga3rjYgTI5mqiS7Oc4VWd_4yNeUV2JjuXADiqGwN8A_HsGBA_0Zswy8DvL5N0M4k" />
+                </div>
+                <div class="space-y-4 pt-12">
+                    <img alt="Modern building model" class="rounded-lg h-48 w-full object-cover shadow-sm"
+                        data-alt="Sleek modern white building scale model"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuBt84zEXzMpQU1Ke_TmCRFDOKlPU123GyAjIw8lxFfrtqyaT0BXUq1RvebXUX9IBySQOnbRuNmI9a0bWfae85lscG6xMA5FLd1GiArhxbbnqWU9zXmAFx2xTnigMxilYYEZJ8mXxlUEmPFZh1zkBU2On4XvMXkIRSIm9hOUNjR8ApZcFYZe-mrvOiC9DcEjl7cfYcJ8mC9wi8YguQmJZEkxI25pRsVIrla4UVuAlteQ23Vq78YBP49GZyjmMFc-_HF4GaSgtrDEzbk" />
+                    <img alt="Model lights" class="rounded-lg h-80 w-full object-cover shadow-sm"
+                        data-alt="Architectural model with glowing internal LED lights"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuBEGjHqkypGw3100CUewB4dOzGpf2MwgDq4tnUtVaOsZDbDafadBooQ77srENAs7vI5YOrzorWgej7Tuvq9sXTmB8-NLMe2JoP-SfJTu74kNmQHmVXAkE1cZnzzvSpgVOSXtMogHlY2skxoddEpOUCG6ez9dIu-h2HCao5Wf-38C8qvBFSl7VoPUoTojlEcvYrHhnDjnNDN8HhWTeEqpWpSVZ7vh_H2Y6kd3WI1uP5g5FzFy2chR60FJ_T1obh1tWw1chM7lUuoc4g" />
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="py-24 px-6 bg-background-alt" id="services">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="font-heading text-4xl text-text-main mb-4">Our Specializations</h2>
+                <div class="w-24 h-1 bg-primary mx-auto"></div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div
+                    class="group p-8 rounded-xl bg-white border border-border-light service-card-shadow transition-all">
+                    <span class="material-symbols-outlined text-primary text-5xl mb-6">location_city</span>
+                    <h3 class="font-subheading font-bold text-text-main text-lg mb-4">Architectural</h3>
+                    <p class="text-text-muted text-sm leading-relaxed mb-6">Comprehensive scale representations for
+                        commercial skyscrapers and retail complexes.</p>
+                    <a class="text-primary text-xs font-bold uppercase tracking-widest flex items-center gap-2 group-hover:gap-4 transition-all"
+                        href="#">Explore <span class="material-symbols-outlined text-sm">arrow_forward</span></a>
+                </div>
+                <div
+                    class="group p-8 rounded-xl bg-white border border-border-light service-card-shadow transition-all">
+                    <span class="material-symbols-outlined text-primary text-5xl mb-6">factory</span>
+                    <h3 class="font-subheading font-bold text-text-main text-lg mb-4">Industrial</h3>
+                    <p class="text-text-muted text-sm leading-relaxed mb-6">Detailed technical models for plants,
+                        refineries, and complex mechanical layouts.</p>
+                    <a class="text-primary text-xs font-bold uppercase tracking-widest flex items-center gap-2 group-hover:gap-4 transition-all"
+                        href="#">Explore <span class="material-symbols-outlined text-sm">arrow_forward</span></a>
+                </div>
+                <div
+                    class="group p-8 rounded-xl bg-white border border-border-light service-card-shadow transition-all">
+                    <span class="material-symbols-outlined text-primary text-5xl mb-6">villa</span>
+                    <h3 class="font-subheading font-bold text-text-main text-lg mb-4">Residential</h3>
+                    <p class="text-text-muted text-sm leading-relaxed mb-6">Luxury villas and residential townships with
+                        detailed landscaping and interiors.</p>
+                    <a class="text-primary text-xs font-bold uppercase tracking-widest flex items-center gap-2 group-hover:gap-4 transition-all"
+                        href="#">Explore <span class="material-symbols-outlined text-sm">arrow_forward</span></a>
+                </div>
+                <div
+                    class="group p-8 rounded-xl bg-white border border-border-light service-card-shadow transition-all">
+                    <span class="material-symbols-outlined text-primary text-5xl mb-6">map</span>
+                    <h3 class="font-subheading font-bold text-text-main text-lg mb-4">Masterplan</h3>
+                    <p class="text-text-muted text-sm leading-relaxed mb-6">Wide-scale urban planning models showcasing
+                        infrastructure and city layouts.</p>
+                    <a class="text-primary text-xs font-bold uppercase tracking-widest flex items-center gap-2 group-hover:gap-4 transition-all"
+                        href="#">Explore <span class="material-symbols-outlined text-sm">arrow_forward</span></a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="py-24 bg-background-main overflow-hidden" id="projects">
+        <div class="px-6 mb-12 flex flex-col md:flex-row md:items-end justify-between max-w-7xl mx-auto gap-6">
+            <div>
+                <h2 class="font-heading text-4xl text-text-main mb-4 italic">Portfolio Masterpieces</h2>
+                <p class="text-text-muted">Selected works that define precision and elegance.</p>
+            </div>
+            <button
+                class="text-primary font-subheading text-xs font-bold uppercase tracking-widest border-b border-primary pb-1">View
+                All Projects</button>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-4 px-4">
+            <div class="relative group overflow-hidden h-96 lg:col-span-2 rounded-lg">
+                <img alt="Corporate Model"
+                    class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                    data-alt="High-rise office building model during sunset"
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuC55RsqALc063Q3b4-KZBhLeXZfWK2k0nA92RJvgB2hoF_rAt1ahDIobR1V4oedHqcGHw4pGlQura-GELpAFuO42iYvT8I6voTSyeRew1rcKtC_Hh4-7HC2fNLu9bABnzdr4Uzumj2YGiz7jSJHta4FtvddS5U7bTCkTerQ6B7w7aLRQmaVk7j6vL-j1ExJXS2wVYMdX2kQ5CjNWR9WlPhhny1_zcL_RJnLz72o8-vHh1z-vKDaifHFskRP-SOiWy3aaDQlKI0Rh9E" />
+                <div
+                    class="absolute inset-0 bg-gradient-to-t from-white/90 via-white/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                </div>
+                <div
+                    class="absolute bottom-0 p-8 transform translate-y-4 group-hover:translate-y-0 transition-transform duration-500">
+                    <p class="text-primary text-xs font-bold tracking-widest mb-2">CORPORATE</p>
+                    <h3 class="text-text-main font-heading text-2xl">The Platinum Tower</h3>
+                </div>
+            </div>
+            <div class="relative group overflow-hidden h-96 rounded-lg">
+                <img alt="Villa Model"
+                    class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                    data-alt="Contemporary luxury villa model with landscape"
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuAMvxLkdnJfcVASgUDm5B2D4Ww_Sq5dr7q4CHI2ImiUSgJQIbOiAqyO1ErgO0mazhkgCyZFpAeVYY67vuR4_ko1qFvl_7i5Z0mbf6yhUZtAzc4avRn2VPiH0NkmcAoASDT6EzBnL7_eJSZeBJsQDQWaA3KzA4lbe01c6dsI_H0k-yXmriIOQsK194dJLKLwDOp9gHuzeUKZSprDQxWZkBB3ufOP0E5ZZtr0Ee1NHcOkqXyyQBGKwUPEEP_L5WePHGf64kj158SXK3I" />
+                <div
+                    class="absolute inset-0 bg-gradient-to-t from-white/90 via-white/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                </div>
+                <div
+                    class="absolute bottom-0 p-8 transform translate-y-4 group-hover:translate-y-0 transition-transform duration-500">
+                    <p class="text-primary text-xs font-bold tracking-widest mb-2">RESIDENTIAL</p>
+                    <h3 class="text-text-main font-heading text-2xl">Azure Estate</h3>
+                </div>
+            </div>
+            <div class="relative group overflow-hidden h-96 rounded-lg">
+                <img alt="Industrial Model"
+                    class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                    data-alt="Complex industrial refinery model with lights"
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuAb_gndstmNFR7jRGgvYuWwqB_rlQvE1RZRFfnEPG6oihcLhfJxBO7SkqGAg8hNcuxw6T8UGd3uf9ScaXEIiEn58yB187NHQlKuZ5kBmBFR62T7qSyOX2ipCPQB_FnjxExRFx23FESkQtiA6GK2D-fQMKDG0fW1PJ6WC_CexqNM11MYP5KS095_ts8l8BKBRmMj2clXN9RatutZh0Goact_XQut5VCOJ6ltwltAremFmQ2Zw3L3hz8FB6x6sZl2rQCozCim2YtM7AE" />
+                <div
+                    class="absolute inset-0 bg-gradient-to-t from-white/90 via-white/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                </div>
+                <div
+                    class="absolute bottom-0 p-8 transform translate-y-4 group-hover:translate-y-0 transition-transform duration-500">
+                    <p class="text-primary text-xs font-bold tracking-widest mb-2">INDUSTRIAL</p>
+                    <h3 class="text-text-main font-heading text-2xl">Genesis Refinery</h3>
+                </div>
+            </div>
+            <div class="relative group overflow-hidden h-96 rounded-lg lg:col-span-1">
+                <img alt="Urban Model"
+                    class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                    data-alt="Urban city planning model with parklands"
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuAmGvOu_I_r8hd51up3ZwJc3v4xbTsYuJqSh0zwnvUNAevxdQsX2lwPhEXOs6LAHsihGxyWtFRiz0ck3qEabSmBla_JGwfLDN-g1IXDC3QOhroxLj8wxDfJNVcZXlBn6LFpr1tgFeMcTSF53eH04O3wmY6rHff3fBlpZlxgvuR3B_o4tc8nSSfxOLkcnRq-0cRjJZq0wJjXiTCr4seSFe4f1wpZGKIzrSo9j89muO8NEa58g0Ap2SQNnDzsU1UdSmMyPbJZOGp3JTg" />
+                <div
+                    class="absolute inset-0 bg-gradient-to-t from-white/90 via-white/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                </div>
+                <div
+                    class="absolute bottom-0 p-8 transform translate-y-4 group-hover:translate-y-0 transition-transform duration-500">
+                    <p class="text-primary text-xs font-bold tracking-widest mb-2">MASTERPLAN</p>
+                    <h3 class="text-text-main font-heading text-2xl">Neo-City Hub</h3>
+                </div>
+            </div>
+            <div class="relative group overflow-hidden h-96 lg:col-span-2 rounded-lg">
+                <img alt="Interior Model"
+                    class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                    data-alt="Detailed interior model of a luxury hotel lobby"
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuDChJiuakxeoG-jOXYJd7wSQadpyxYNWgA8umKpolzqwUu4zakaUHNRWKKNWtpppVliqvE1hFvtBoshIAfMOPLvE2lDcXvr8U0wB_A0MtTwPvSRogUTuhT8NuNNxaN5582uAO7rnS8eAkuGDVYBpKkcShiuSaxfsyKxckk6TX0daLX4Bm89hyuG9zQI3pNrqhGc29qhtVU1oY33bfsmroBf5h6lBv2RbN4w5yIDxEE5fxhrOIaA3gD15jUzi1CAtVULz4M3vc508mA" />
+                <div
+                    class="absolute inset-0 bg-gradient-to-t from-white/90 via-white/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                </div>
+                <div
+                    class="absolute bottom-0 p-8 transform translate-y-4 group-hover:translate-y-0 transition-transform duration-500">
+                    <p class="text-primary text-xs font-bold tracking-widest mb-2">INTERIOR</p>
+                    <h3 class="text-text-main font-heading text-2xl">Lumina Grand Lobby</h3>
+                </div>
+            </div>
+            <div class="relative group overflow-hidden h-96 rounded-lg">
+                <img alt="Abstract Model"
+                    class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                    data-alt="Abstract artistic architectural structure model"
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuAHhL1BdKpNEQYjShVpY-TDru9iFSqnECuL8A9ozoC5H7t1hd12vrob4ypipG9do75vU7Z7uYebfw172ldbZdR3B3QHyqcMtUunaTD3G1Hkn9Q0ugnrvJd0CPhWfuv2mphFha5rQa5bc5cXip2AI5p1CYnwB8tdDyTR7UrO6incPjo76KTSxsLXcduzaSeeQsvfQIgYhWgZUv0KRem9f3ZRm22rSK5MWGIgFF5rEcMxV_8iuK2lFF5Kaq_dWJ1TT9q7nk0UXxRLy2w" />
+                <div
+                    class="absolute inset-0 bg-gradient-to-t from-white/90 via-white/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                </div>
+                <div
+                    class="absolute bottom-0 p-8 transform translate-y-4 group-hover:translate-y-0 transition-transform duration-500">
+                    <p class="text-primary text-xs font-bold tracking-widest mb-2">ARTISTIC</p>
+                    <h3 class="text-text-main font-heading text-2xl">The Helix Pavilion</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="py-24 px-6 bg-background-alt">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="font-heading text-4xl text-text-main text-center mb-20 italic">Our Crafting Journey</h2>
+            <div class="relative">
+                <div class="hidden lg:block absolute top-1/2 left-0 w-full h-px bg-primary/20 -translate-y-1/2"></div>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-12 relative">
+                    <div class="text-center group">
+                        <div
+                            class="w-20 h-20 bg-white rounded-full flex items-center justify-center mx-auto mb-6 relative z-10 border border-primary/20 shadow-sm group-hover:bg-primary transition-all">
+                            <span class="material-symbols-outlined text-primary group-hover:text-white">chat</span>
+                        </div>
+                        <h4 class="text-text-main font-subheading font-bold mb-2">Consultation</h4>
+                        <p class="text-text-muted text-xs px-4">Initial brief &amp; blueprint analysis</p>
+                    </div>
+                    <div class="text-center group">
+                        <div
+                            class="w-20 h-20 bg-white rounded-full flex items-center justify-center mx-auto mb-6 relative z-10 border border-primary/20 shadow-sm group-hover:bg-primary transition-all">
+                            <span class="material-symbols-outlined text-primary group-hover:text-white">draw</span>
+                        </div>
+                        <h4 class="text-text-main font-subheading font-bold mb-2">Digital Prep</h4>
+                        <p class="text-text-muted text-xs px-4">CAD optimization &amp; 3D modeling</p>
+                    </div>
+                    <div class="text-center group">
+                        <div
+                            class="w-20 h-20 bg-white rounded-full flex items-center justify-center mx-auto mb-6 relative z-10 border border-primary/20 shadow-sm group-hover:bg-primary transition-all">
+                            <span
+                                class="material-symbols-outlined text-primary group-hover:text-white">precision_manufacturing</span>
+                        </div>
+                        <h4 class="text-text-main font-subheading font-bold mb-2">Fabrication</h4>
+                        <p class="text-text-muted text-xs px-4">Laser cutting &amp; 3D printing</p>
+                    </div>
+                    <div class="text-center group">
+                        <div
+                            class="w-20 h-20 bg-white rounded-full flex items-center justify-center mx-auto mb-6 relative z-10 border border-primary/20 shadow-sm group-hover:bg-primary transition-all">
+                            <span class="material-symbols-outlined text-primary group-hover:text-white">brush</span>
+                        </div>
+                        <h4 class="text-text-main font-subheading font-bold mb-2">Assembly</h4>
+                        <p class="text-text-muted text-xs px-4">Hand-finishing &amp; detailing</p>
+                    </div>
+                    <div class="text-center group">
+                        <div
+                            class="w-20 h-20 bg-white rounded-full flex items-center justify-center mx-auto mb-6 relative z-10 border border-primary/20 shadow-sm group-hover:bg-primary transition-all">
+                            <span
+                                class="material-symbols-outlined text-primary group-hover:text-white">local_shipping</span>
+                        </div>
+                        <h4 class="text-text-main font-subheading font-bold mb-2">Delivery</h4>
+                        <p class="text-text-muted text-xs px-4">Secure transport &amp; onsite setup</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="py-24 px-6 bg-background-main" id="contact">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-20">
+            <div class="space-y-12">
+                <div>
+                    <h2 class="font-heading text-4xl text-text-main mb-6">Let's Build Your <br /> <span
+                            class="text-primary italic">Vision</span> Together</h2>
+                    <p class="text-text-muted max-w-md">Ready to start your next project? Get in touch with our experts
+                        for a personalized consultation.</p>
+                </div>
+                <div class="space-y-6">
+                    <div class="flex items-start gap-4">
+                        <span class="material-symbols-outlined text-primary mt-1">location_on</span>
+                        <div>
+                            <p class="text-text-main font-bold">Studio Address</p>
+                            <p class="text-text-muted text-sm">Industrial Hub, Block B-12<br />Mumbai, Maharashtra,
+                                India</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-4">
+                        <span class="material-symbols-outlined text-primary mt-1">mail</span>
+                        <div>
+                            <p class="text-text-main font-bold">Email Us</p>
+                            <p class="text-text-muted text-sm">projects@abhirajartstudio.com</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-4">
+                        <span class="material-symbols-outlined text-primary mt-1">call</span>
+                        <div>
+                            <p class="text-text-main font-bold">Call Us</p>
+                            <p class="text-text-muted text-sm">+91 98765 43210</p>
+                        </div>
+                    </div>
+                </div>
+                <div
+                    class="h-64 rounded-lg overflow-hidden grayscale hover:grayscale-0 transition-all duration-700 shadow-sm border border-border-light">
+                    <img alt="Studio location map" class="w-full h-full object-cover" data-location="Mumbai, India"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuBJQT71qnD9VXcFW7MGWYliIOpqrsn0jfIsesSINezC6jedujxSnpz0pIJlvafmGYLRCXRjkx8XsNlxRe83MnwaefaQjL2LfO2DWXrslpjmqhcR8Oys50yBcq8QrFj1fU-Ifsnr3r4ZX_9qxSGlZIp33Nyh6fqFs5TVUfuJppX8r6P163krwDGa_iEffGl5R1n-el_4bgzb3EYo62MEy9nIXMSMecg6KRsrlQZLVHEK9GRcQvaGbsUC3Ed0kRR2OIZhsM4GzJj5GCk" />
+                </div>
+            </div>
+            <div class="bg-background-alt p-10 rounded-2xl border border-border-light shadow-sm">
+                <form class="space-y-6">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div class="space-y-2">
+                            <label class="text-xs uppercase tracking-widest text-text-muted">Full Name</label>
+                            <input
+                                class="w-full bg-white border border-border-light rounded py-3 px-4 focus:ring-1 focus:ring-primary focus:border-primary text-text-main transition-all"
+                                placeholder="John Doe" type="text" />
+                        </div>
+                        <div class="space-y-2">
+                            <label class="text-xs uppercase tracking-widest text-text-muted">Email Address</label>
+                            <input
+                                class="w-full bg-white border border-border-light rounded py-3 px-4 focus:ring-1 focus:ring-primary focus:border-primary text-text-main transition-all"
+                                placeholder="john@example.com" type="email" />
+                        </div>
+                    </div>
+                    <div class="space-y-2">
+                        <label class="text-xs uppercase tracking-widest text-text-muted">Service Type</label>
+                        <select
+                            class="w-full bg-white border border-border-light rounded py-3 px-4 focus:ring-1 focus:ring-primary focus:border-primary text-text-main transition-all">
+                            <option>Architectural Model</option>
+                            <option>Industrial Plant</option>
+                            <option>Residential Villa</option>
+                            <option>Urban Masterplan</option>
+                        </select>
+                    </div>
+                    <div class="space-y-2">
+                        <label class="text-xs uppercase tracking-widest text-text-muted">Message</label>
+                        <textarea
+                            class="w-full bg-white border border-border-light rounded py-3 px-4 focus:ring-1 focus:ring-primary focus:border-primary text-text-main transition-all"
+                            placeholder="Tell us about your project requirements..." rows="4"></textarea>
+                    </div>
+                    <button
+                        class="w-full bg-primary text-white py-4 rounded font-subheading font-bold uppercase tracking-widest hover:bg-primary/90 transition-all shadow-lg shadow-primary/20">
+                        Submit Request
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+    <footer class="bg-background-main border-t border-border-light pt-20 pb-10 px-6">
+        <div class="max-w-7xl mx-auto flex flex-col items-center">
+            <div class="flex items-center gap-3 mb-12">
+                <div class="w-12 h-12 bg-primary flex items-center justify-center rounded">
+                    <span class="material-symbols-outlined text-white font-bold">architecture</span>
+                </div>
+                <h2 class="font-heading text-2xl tracking-wider text-text-main">Abhiraj <span class="text-primary">Art
+                        Studio</span></h2>
+            </div>
+            <div class="flex gap-12 mb-12">
+                <a class="text-text-muted hover:text-primary transition-colors uppercase text-xs tracking-[0.2em]"
+                    href="#">Instagram</a>
+                <a class="text-text-muted hover:text-primary transition-colors uppercase text-xs tracking-[0.2em]"
+                    href="#">LinkedIn</a>
+                <a class="text-text-muted hover:text-primary transition-colors uppercase text-xs tracking-[0.2em]"
+                    href="#">Behance</a>
+                <a class="text-text-muted hover:text-primary transition-colors uppercase text-xs tracking-[0.2em]"
+                    href="#">Pinterest</a>
+            </div>
+            <div class="text-center space-y-4">
+                <p class="text-text-muted/60 text-xs uppercase tracking-widest">© 2024 Abhiraj Art Studio. All rights
+                    reserved.</p>
+                <p class="text-[10px] text-text-muted/40 uppercase tracking-[0.3em]">Built for Architectural Excellence
+                </p>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
